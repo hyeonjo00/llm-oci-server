@@ -1,0 +1,57 @@
+# Build artifacts
+llm-runtime/build/
+dist/
+
+# Model files — never commit GGUF weights
+*.gguf
+llm-runtime/models/
+
+# llama.cpp is tracked as a git submodule — do not track its contents directly
+# (remove this line if you choose to vendor it as plain files instead)
+# llm-runtime/llama.cpp/ is registered in .gitmodules
+
+# Node.js
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.next/
+out/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime process artifacts
+*.pid
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# PowerShell artifacts
+$null
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

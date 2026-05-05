@@ -1,0 +1,6 @@
+PS C:\vscode\llm-project> curl http://127.0.0.1:8080/completion \
+  -H "Content-Type: application/json" \
+  -d '{
+    "prompt": "Hello",
+    "n_predict": 30
+  }'

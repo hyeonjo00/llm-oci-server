@@ -1,0 +1,28 @@
+llama.cpp
+New chat
+⌘
+O
+Search
+⌘
+K
+MCP Servers
+Settings
+Recent conversations
+Explain what this LLM server does in one paragraph.
+Toggle Sidebar
+Explain what this LLM server does in one paragraph.
+
+The LLM server is a Linux-based virtual machine (VM) that provides a secure environment for running Linux-based applications. It is a cloud-hosted server that comes with a pre-installed Linux operating system, Apache, MySQL, and PHP. The LLM server supports multiple virtual machines, and it can be accessed from anywhere in the world. The LLM server provides a reliable and secure environment for running Linux-based applications, making it an ideal option for developers who need a cloud-based environment to test their applications.
+
+model.gguf
+Reading
+Generation
+109 tokens
+6.1s
+17.84 t/s
+Open prompt picker
+Open resource picker
+Add files, prompts, tools or MCP Servers
+model.gguf
+Send
+Chat 2026. 5. 5. 오후 8:26:40 - llama.cpp

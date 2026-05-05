@@ -1,0 +1,6 @@
+**/.git/
+build/
+_workspace*/
+models/
+*.gguf
+*.log
