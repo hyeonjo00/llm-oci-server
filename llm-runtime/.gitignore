@@ -1,0 +1,75 @@
+# =========================
+# Build artifacts (CRITICAL)
+# =========================
+build/
+bin/
+out/
+*.o
+*.so
+*.so.*
+*.a
+*.dll
+*.exe
+
+# =========================
+# CMake
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+install_manifest.txt
+CTestTestfile.cmake
+
+# =========================
+# Models (CRITICAL - DO NOT TRACK)
+# =========================
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# =========================
+# Logs and runtime artifacts
+# =========================
+*.log
+*.pid
+*.out
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Python helper scripts
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Docker temp files
+# =========================
+*.tar
+*.tar.gz
+
+# =========================
+# Test and benchmark output
+# =========================
+*.results
+perplexity_results.json
